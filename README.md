@@ -62,4 +62,4 @@ When clicking a history item to re-copy an image, the app uses Electron's native
 
 ## 📄 License
 
-# MIT
+MIT
