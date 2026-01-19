@@ -49,7 +49,6 @@ File Path Encoding (Windows)
 
 Windows stores file paths in the clipboard using the FileNameW format (UTF-16 LE). Standard string conversion results in "mojibake" (squares/symbols). This app correctly decodes the buffer using ucs2 and strips null bytes to get the clean file path.
 
-<<<<<<< HEAD
 Image Copying
 
 When clicking a history item to re-copy an image, the app uses Electron's nativeImage to write actual image data to the clipboard, ensuring it can be pasted into applications like Photoshop, Discord, or Slack (instead of just pasting a text URL).
@@ -63,9 +62,4 @@ When clicking a history item to re-copy an image, the app uses Electron's native
 
 ## 📄 License
 
-MIT
-=======
-- **Electron** - Desktop uygulaması
-- **Node.js** - Backend
-- **HTML/CSS/JavaScript** - Frontend
->>>>>>> b18a0df779cdfceba1c7662df408878eba6166de
+# MIT
